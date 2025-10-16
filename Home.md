@@ -5,7 +5,7 @@ Welcome to the Kernseife Documentation Page.
 [BTP Installation Guide](https://github.com/SAP/project-kernseife/wiki/BTP-Installation-Guide)<br/>
 
 ### How do I use Kernseife?
-[Classification Guides](https://github.com/SAP/project-kernseife/wiki/Classification-Guide)<br/>
-
+[Classification Setup Guides](https://github.com/SAP/project-kernseife/wiki/Classification-Setup-and-Management-Guide)<br/>
+[Explanation of Classification and Ratings](https://github.com/SAP/project-kernseife/wiki/Ratings-&-Classification)
 
 [Frequently Asked Questions](https://github.com/SAP/project-kernseife/wiki/FAQ)
