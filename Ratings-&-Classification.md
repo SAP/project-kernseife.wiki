@@ -1,5 +1,3 @@
-# Documentation on classification
-
 ## Impact of Classification
 Ratings define for a SAP object the result in our Kernseife ATC Check. This includes the severity / finding priority (Error/Warning/Information) as well as the "Kernseife" score.
 This score can be used to compare custom code objects and to identify the objects with the highest dependency to SAP objects, that you do not want to refer to.
