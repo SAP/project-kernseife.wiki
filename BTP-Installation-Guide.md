@@ -90,5 +90,15 @@ Feel free to now define Groups and assign Apps to them.
 Congratulations, you should now be able to use your Kernseife BTP Tenant!
 
 ## Initial Kernseife Setup
+1. Open the "Setup" App
+2. Click on the "Initial Setup" Button
+3. Enter the Contact Person
+4. Enter the System Prefix (will be used as a Prefix to every System to identify the customer, max. 6 uppercase characters, no spaces)
+5. Enter the name of your Company as "Customer"
+> [!NOTE]
+> This is required as Kernseife technically supports multiple Customers per tenant. For now we have not enabled this feature as it might be confusing and >most customers use Kernseife in a single customer way.
+6. (Optional) You can import the Ratings described in the [Ratings Guide](https://github.com/SAP/project-kernseife/wiki/Ratings-&-Classification) by using the default [Config URL](https://raw.githubusercontent.com/SAP/project-kernseife/refs/heads/main/defaultSetup.json). Feel free to download it and host your own version somewhere and enter the url instead.
 
-
+> [!IMPORTANT]
+>Keep in mind, if you deviate from the Ratings provided by us, some features will not be available anymore (e.g. Default Classification Logic).
+7. Click "Initial Setup"
