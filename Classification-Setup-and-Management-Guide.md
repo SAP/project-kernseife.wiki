@@ -5,6 +5,8 @@ Once you then rerun the check, those findings should disappear and be replaced w
 This allows the user of Kernseife also to keep track on all SAP Objects used inside their custom code.
 
 On the other side, it requires some additional work and sometimes delays transport releases, as those "Missing Classifications" are Priority 1 and need to be addressed (if you have setup a proper governance).
+> [!IMPORTANT]
+> Please make sure you execute the Intial BTP Setup steps described [here](https://github.com/SAP/project-kernseife/wiki/BTP-Installation-Guide#initial-kernseife-setup).
 
 ## Setup the initial Classification (Optional)
 If you don't want to start with an empty system, we recommend you upload the default classification.
