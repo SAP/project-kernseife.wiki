@@ -9,9 +9,7 @@ While it might be a benefit to adjust a classification specifically to your usec
 
 * [Business Accelerator Hub](https://api.sap.com/products/SAPS4HANACloudPrivateEdition/overview) for released APIs and their documentation
 
-* [Cloudification Repository](https://sap.github.io/abap-atc-cr-cv-s4hc/?version=objectReleaseInfo_PCELatest.json) for released objects (of the current PCE version)
-
-* [Cloudification Repository](https://sap.github.io/abap-atc-cr-cv-s4hc/?version=objectClassifications_3TierModel.json) for classic API and "noAPI" objects
+* [Cloudification Repository](https://sap.github.io/abap-atc-cr-cv-s4hc) for released objects (of the latest PCE version), Classic APIs and NoAPIs.
 
 ## Classification Categories
 | Category ID | Category Name | Criticality | Kernseife Points | Clean Core Level* |Description | Example |
