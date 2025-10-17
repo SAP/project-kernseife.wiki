@@ -26,12 +26,20 @@
 ## Build & Deploy
 
 1. Login to your CF CLI
-2. Install dependencies and build:
+2. Setup CAP (Optional, in case you already did CAP Typescript)
+   You can find the official guides [here](https://cap.cloud.sap/docs/get-started/#setup) and [here]      (https://cap.cloud.sap/docs/node.js/typescript#enable-typescript-support).
+
+   Basically you have to run:
+   ```bash
+   npm add -g @sap/cds-dk
+   npm i -g typescript ts-node tsx
+   ```
+3. Install dependencies and build:
    ```bash
    npm install
    npm run mbt
    ```
-3. Choose your deployment target:
+4. Choose your deployment target:
 
    For development:
      ```bash
