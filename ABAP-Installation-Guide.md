@@ -96,13 +96,17 @@ Make sure the new Variant is a public one and not a personal one.
 
 <img width="420" alt="image" src="https://github.com/user-attachments/assets/46166da6-90f7-4407-a651-595961e2ee5e" />
 
+>[!Note]
+>If you used ABAP_CLOUD_DEVELOPMENT_3TIER as a template, you should:<br/>
+>Disable the "Usage of Released APIs" Check.<br/>
+>Enable the "Check for Enhancement Technology".<br/>
 
-If you used ABAP_CLOUD_DEVELOPMENT_3TIER, you should
-Disable the "Usage of Released APIs" Check.
-Enable the "Check for Enhancement Technology".
-
-In every case you need to activate the "Kernseife: Usage of APIs" Check.
+**In every case you need to activate the "Kernseife: Usage of APIs" Check.**
 
 ![image](https://github.com/user-attachments/assets/e9ad498f-52fa-45c0-85ea-73ef50119ca4)
+
+You can also just create a new Check Variant and only enable the "Kernseife: Usage of APIs" check.
+This is useful if you want to use the [BTP App with Scoring & Development Objects](https://github.com/SAP/project-kernseife/wiki/Scoring-&-Development-Object-Guide).
+
 
 Congratulations, you are now able to use the Kernseife ATC Check.
