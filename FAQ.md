@@ -84,6 +84,8 @@ Please enter the transport request which is used for correction instructions."
 ```
 
 ## Dump *LOAD_PROGRAM_CLASS_MISMATCH*
+<img width="1647" height="923" alt="image" src="https://github.com/user-attachments/assets/171d1a9f-1bc1-4a2c-91a5-ac2fe7cfabb3" />
+
 Most likely after you ran report RS_ABAP_SETUP_ANALYSIS, your ATC (and half your other System, like SE80) dumps for every User.
 Please check [SAP Note 2296826](https://me.sap.com/notes/2296826)
 
