@@ -83,6 +83,15 @@ You most likely forgot to execute the manual step of this [note](https://me.sap.
 Please enter the transport request which is used for correction instructions."
 ```
 
+## Dump *LOAD_PROGRAM_CLASS_MISMATCH*
+Most likely after you ran report RS_ABAP_SETUP_ANALYSIS, your ATC (and half your other System, like SE80) dumps for every User.
+Please check [SAP Note 2296826](https://me.sap.com/notes/2296826)
+
+There are multiple options, the one that works best, in our opinion is:
+Running Report `RSGENDUMP` for your user.
+But it is generally recommended to check with your Basis Team.
+
+
 ## "A PROCESS statement is missing." during Import of the latest Kernseife release in ABAPGit
 "A PROCESS statement is missing." => see [Issue](https://github.com/SAP/project-kernseife/issues/33) => Update to the latest ABAPGit Version
 
