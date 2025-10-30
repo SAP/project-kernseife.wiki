@@ -73,6 +73,10 @@ So far we don't track usage of objects inside custom objects which are released,
 
 # Known Issues / Bugs
 
+> [!Important]
+> Please note that most issues listed here are not caused by Kernseife, but rather they are encountered by users of Kernseife, when 
+> implementing the Stanard ATC Notes required for Kernseife. As we often get asked for support, we listed them here, so users can find help.
+
 ## Dump *Function module "RS_ABAP_GET_INTFS_INCL_INFT_E" is not found*
 
 <img width="775" height="691" alt="image" src="https://github.com/user-attachments/assets/f320f761-2102-4311-8b2b-393ecef031e9" />
