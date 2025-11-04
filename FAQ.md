@@ -69,7 +69,7 @@ You can adjust the Severity, Score and Level in the Rating Configuration based o
 ### Tracking of Usage of Released Objects
 In "Scoring Mode" we also report findings for released objects.
 This is required as we want to show the full picture on not only "bad" usages, but also "good" ones.
-So far we don't track usage of objects inside custom objects which are released, as the Standard ATC Check also ignores them completly.
+So far we don't track usage of objects inside custom objects which are using Language Version ABAP Cloud, as the Standard ATC Check also ignores them completly.
 
 # Known Issues / Bugs
 
