@@ -99,6 +99,8 @@ But it is generally recommended to check with your Basis Team.
 
 
 ## "A PROCESS statement is missing." during Import of the latest Kernseife release in ABAPGit
+<img width="482" height="66" alt="image" src="https://github.com/user-attachments/assets/b8bafcf3-e971-4a73-ac37-2aec96195774" />
+
 "A PROCESS statement is missing." => see [Issue](https://github.com/SAP/project-kernseife/issues/33) => Update to the latest ABAPGit Version
 
 ## Why are there check failures and dumps due to ITAB_DUPLICATE_KEYS?
