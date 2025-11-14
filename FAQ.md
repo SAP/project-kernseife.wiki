@@ -71,6 +71,11 @@ In "Scoring Mode" we also report findings for usage of released objects.
 This is required as we want to show the full picture on not only "bad" usages, but also "good" ones.
 So far we don't track usage of objects inside custom objects which are using Language Version ABAP Cloud, as the Standard ATC Check also ignores them completly. But we still track the existance of Objects with Language Version ABAP Cloud.
 
+### Filtering of Key-User Objects
+> [!Important]
+> This feature so far only works for Local ATC Check scenarios, as there is not Remote API for this.
+As note [3593439](https://me.sap.com/notes/3593439) is not available for all releases, we wanted to also implement a filter for key-user generated objects.
+
 # Known Issues / Bugs
 
 > [!Important]
