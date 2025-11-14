@@ -67,9 +67,9 @@ That's why we added another Finding Code (TBLTYP and TBLTYP_SUC) for those situa
 You can adjust the Severity, Score and Level in the Rating Configuration based on your opinion about this kind of usage.
 
 ### Tracking of Usage of Released Objects
-In "Scoring Mode" we also report findings for released objects.
+In "Scoring Mode" we also report findings for usage of released objects.
 This is required as we want to show the full picture on not only "bad" usages, but also "good" ones.
-So far we don't track usage of objects inside custom objects which are using Language Version ABAP Cloud, as the Standard ATC Check also ignores them completly.
+So far we don't track usage of objects inside custom objects which are using Language Version ABAP Cloud, as the Standard ATC Check also ignores them completly. But we still track the existance of Objects with Language Version ABAP Cloud.
 
 # Known Issues / Bugs
 
