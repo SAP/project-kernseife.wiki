@@ -61,14 +61,24 @@ Of course you can also use ADT, but keep in mind the data export there is limite
 
 ## Update the Classification
 To now apply the updated classification in your system, do the following:
+
+### Download/Export Classification File for System Upload
+For Kernseife BTP version < 1.4.X
 1. Open the "Manage Classifications" App in Kernseife BTP
 2. Click "Download JSON" and wait for the .zip file do be downloaded.
-3. Logon to your System
-4. Run Report `ZKNSF_CLASSIFICATION_MANAGR`
-5. Click on "Upload API File" in the ALV Toolbar
-6. Confirm that you want to overwrite the existing classification
-7. Select the .zip file you downloaded in the previous step
-8. Rerun the ATC Check to apply the new classification
+For Kernseife BTP version >= 1.4.X
+1. Open the "Jobs" App in Kernseife BTP
+2. Click "Export" and select "Classification (System Upload Format)
+3. Click "Ok"
+4. Once the Job has finished, open the Details and download the zip files in "Export Files".
+
+### Upload Classification to System
+1. Logon to your System
+2. Run Report `ZKNSF_CLASSIFICATION_MANAGR`
+3. Click on "Upload API File" in the ALV Toolbar
+4. Confirm that you want to overwrite the existing classification
+5. Select the .zip file you downloaded in the previous step
+6. Rerun the ATC Check to apply the new classification
 
 > [!IMPORTANT]
 > Updating the Classification will not automatically change/update previous ATC Run Results.
