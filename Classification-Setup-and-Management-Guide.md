@@ -48,7 +48,7 @@ Of course you can also use ADT, but keep in mind the data export there is limite
 >This doesn't mean we won't provide such a feature in the future. Feel free to build it and open a PR <3!
 
 ## Importing the Missing Classifications
-1. Open the "Import Center" App in Kernseife BTP
+1. Open the "Jobs" App in Kernseife BTP
 2. Click on "Import" Function
 3. Select "Missing Classification Import" as Type in the Popup
 > [!NOTE]
@@ -56,8 +56,6 @@ Of course you can also use ADT, but keep in mind the data export there is limite
 >If you select a Default Rating, all new objects will be using this rating. Same with the Comment Field.<br />
 4. Select the csv file you exported in the previous step
 5. Click OK
-> [!NOTE]
->You can track the import in the "Monitor Jobs" App (or manually refresh the Import List and wait for the status to change to "IMPORTED")
 
 **🚀 Congratulations you have now updated your Classification**
 
