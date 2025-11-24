@@ -107,3 +107,8 @@ Congratulations, you should now be able to use your Kernseife BTP Tenant!
 
 > [!IMPORTANT]
 >Keep in mind, if you deviate from the Ratings provided by us, some features will not be available anymore (e.g. Default Classification Logic).
+
+## Import Initial Default Classification
+If you want to use the default Classification as a start point, please open the "Jobs Import/Export" App and import this [zip file](https://github.com/SAP/project-kernseife/raw/refs/heads/main/externalClassification_External.zip) using the "Import" action.
+
+<img width="534" height="212" alt="image" src="https://github.com/user-attachments/assets/fc989295-7cc8-4381-a05e-3b1dc8b6b24c" />
