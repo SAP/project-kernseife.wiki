@@ -61,10 +61,10 @@
 We provide a GitHub Actions workflow for automated builds and deployments following [CAP's continuous deployment guidelines](https://cap.cloud.sap/docs/releases/aug25#continuous-deployments).
 
 Required GitHub Environment Setup:
-![Github Environment Configuration](res/img/github_environment.png)
+<img width="1191" height="871" alt="image" src="https://github.com/user-attachments/assets/602b5de0-a4e3-4dbf-a035-4cf82c5eb85c" />
 
 Successful Deployment Example:
-![Deployment Success Screenshot](res/img/deployment_success.png)
+<img width="1444" height="91" alt="image" src="https://github.com/user-attachments/assets/629bc8a8-ca23-48f0-9077-0e9614f672be" />
 
 ### Post-Deployment Setup
 Assign your user to the role `kernseife-admin-${space}` (space name dependent)
