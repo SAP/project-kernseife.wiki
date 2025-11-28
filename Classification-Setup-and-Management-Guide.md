@@ -23,6 +23,8 @@ If you don't want to start with an empty system, we recommend you upload the def
 
 ## Exporting the Missing Classifications
 To extract all the Unclassified objects, we have provided the CDS View `ZKNSF_I_MISSING`.
+> [!NOTE]
+> As the view relies on ATC data, please leverage ABAP Test Cockpit (and not Code Inspector) for running the check.
 The easiest way to export it is by using SE16N and the build export function via csv.
 This will provide you with the proper column names required for the import into the BTP app.
 1. Logon to your system
