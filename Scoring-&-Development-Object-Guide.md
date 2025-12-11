@@ -8,7 +8,7 @@ After the ATC Check Run is complete you can then export the information using th
 > [!NOTE]
 >If you want to see the information without using the BTP App, you can also use the CDS View ZKNSF_I_DEVELOPMENT_OBJECTS.
 
-Open the "Jobs Import/Export" App and import the csv as Type "Findings Import".
+Open the "Monitor Import/Export" App and import the csv as Type "Findings Import".
 Select the correct System where you ran the ATC Check.
 
 Once the import is finished, you should be able to see the Development Objects in either the "Development Objects" App or the "Overview" App.
