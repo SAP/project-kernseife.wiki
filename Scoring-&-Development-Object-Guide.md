@@ -4,7 +4,7 @@ For this we recommend creating a seperate ATC Check Variant with only the Kernse
 For this variant you need to enable the "Track Language Version" Option in the Check:
 <img width="1292" height="394" alt="image" src="https://github.com/user-attachments/assets/699f9bc3-f3cc-47ee-8130-d12a7df2e4c5" />
 
-After the ATC Check Run is complete you can then export the information using the CDS View ZKNSF_I_EXPORT via SE16N and export it as a CSV file.
+After the ATC Check Run is complete you can then export the information using the CDS View ZKNSF_I_EXPORT via SE16N and export it as a CSV file. **Make sure to filter on the Run Id of the ATC Scheduled Run you used.**
 > [!NOTE]
 >If you want to see the information without using the BTP App, you can also use the CDS View ZKNSF_I_DEVELOPMENT_OBJECTS.
 
