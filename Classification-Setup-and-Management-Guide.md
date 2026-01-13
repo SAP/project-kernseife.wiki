@@ -11,7 +11,7 @@ On the other side, it requires some additional work and sometimes delays transpo
 ## Setup the initial Classification (Optional)
 If you don't want to start with an empty system, we recommend you upload the default classification.
 
-1. Download the [Default Classification](https://raw.githubusercontent.com/SAP/project-kernseife/refs/heads/main/defaultClassification.json)
+1. Download the [Default Classification](https://raw.githubusercontent.com/SAP/project-kernseife/refs/heads/main/defaultClassification_System.json)
 2. Logon to your System
 3. Run Report `ZKNSF_CLASSIFICATION_MANAGR`
 4. Click on "Upload API File" in the ALV Toolbar
