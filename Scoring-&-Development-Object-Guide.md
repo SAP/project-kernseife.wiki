@@ -15,3 +15,7 @@ Open the "Jobs" App and import the csv using the "Findings Import (CSV)" Import 
 Make sure to select the correct System where you ran the ATC Check in the Popup.
 
 Once the import is finished, you should be able to see the Development Objects in either the "Custom Code" App or the "Overview" App.
+
+> [!NOTE]
+> If you are not able to use the BTP Setup, but still want to automatically create the Custom Code Migration App Project and the Kernseife Scoring Check > Variant automatically, you can just call the Function Module `ZKNSF_CREATE_PROJECT` in SE37.
+> Be warned, this will automatically also start a full system ATC check run, so plan your system load accordingly.
