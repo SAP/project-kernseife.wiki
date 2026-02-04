@@ -1,13 +1,12 @@
 # How to install the Kernseife ATC Check
 
 > [!CAUTION]  
-> As this check is based on the "Usage of APIs" Check, it is necessary to have [SAP Note 3565942](https://me.sap.com/notes/3565942) implemented in your system.
-
+> As this check is based on the "Usage of APIs" Check, it is necessary to have [SAP Note 3565942](https://me.sap.com/notes/3565942) >implemented in your system.<br>
 >As we don't have multiple Development/Test S/4 Systems, we are unfortunatly not able to check if this Version of Kernseife works with 
 >older versions of the ATC Note and without some other Notes.
->In case you find any dependencies or incompatibilities, please open an issue and we will help you figure things out.
->As we revamped the Upload Report, [SAP Note 3630552](https://me.sap.com/notes/3630552) is now also **mandatory**.
->Due to breaking changes, [SAP Note 3710789](https://me.sap.com/notes/3710789) is now also **mandatory**.
+>In case you find any dependencies or incompatibilities, please open an issue and we will help you figure things out.<br>
+>As we revamped the Upload Report, [SAP Note 3630552](https://me.sap.com/notes/3630552) is now also **mandatory**.<br>
+>Due to breaking changes, [SAP Note 3710789](https://me.sap.com/notes/3710789) is now also **mandatory**.<br>
 >
 >In general SAP has released a new [SAP Note 3627152](https://me.sap.com/notes/3627152) which helps you identify SAP Notes which are related to 
 >Clean Core and should be implemented in your system in case you want to actually start your Clean Core Journey.
